@@ -1,0 +1,76 @@
+{
+  "default_projects": [
+    "toutiao",
+    "xianyu",
+    "beauty-video"
+  ],
+  "projects": [
+    {
+      "id": "beauty-video",
+      "name": "美女视频账号",
+      "sources": [
+        "https://x.com/munaguovuo/status/2135325081463292262",
+        "https://x.com/LiEvancool/status/2129942885785325971",
+        "https://x.com/Tanghulu188/status/2136395022677188923"
+      ],
+      "first_task": "先交原创人物母版与3条同风格短样片",
+      "work": "原创成年人物母版、3条无配乐试片、会员或定制产品、授权内运营与数据复盘",
+      "prompt": "接入 https://github.com/nyanshiba/muse-tan 的 custom.x_thread 公开X读取API与 x_post_fetch，用API完整读取 https://x.com/munaguovuo/status/2135325081463292262 和 https://x.com/LiEvancool/status/2129942885785325971 的正文、Article和关键图片，学习成我的“虚拟人物账号”项目手册，结合我的素材与预算，自主完成人物母版、3条无配乐试片、会员或定制产品设计、授权内运营和数据复盘，先交可打开的样品再持续迭代；注册、扫码、验证码、新增付款或授权变化统一回主会话找我。"
+    },
+    {
+      "id": "merchant-drama",
+      "name": "商家定制短剧",
+      "sources": [
+        "https://x.com/dongzaidd/status/2132724851634827490",
+        "https://x.com/dongzaidd/status/2130468096674512902"
+      ],
+      "first_task": "用自有或授权素材交一条商家短剧样片",
+      "work": "客户需求整理、授权角色与商品素材、短剧脚本和分镜、首镜头样片、整片制作与修改交付",
+      "prompt": "接入 https://github.com/nyanshiba/muse-tan 的 custom.x_thread 公开X读取API与 x_post_fetch，用API完整读取https://x.com/dongzaidd/status/2132724851634827490、https://x.com/dongzaidd/status/2130468096674512902的正文、Article和关键图片，学习并保存成我的“商家定制短剧”项目手册，再结合我的账号、素材和预算，自主完成客户需求整理、授权角色与商品素材、短剧脚本和分镜、首镜头样片、整片制作与修改交付，按真实结果继续迭代；需要注册、扫码、验证码、新增付款或未覆盖的对外授权时，统一回主会话找我。"
+    },
+    {
+      "id": "affiliate-fashion",
+      "name": "时尚内容联盟营销",
+      "sources": [
+        "https://x.com/nxtxan/status/2134284036122312778"
+      ],
+      "first_task": "检查申请资格并交首件商品的完整待审内容",
+      "work": "当前官方联盟条件核对、申请材料准备、垂类选品、商品信息核对、多平台图文、推广链接与订单佣金复盘",
+      "prompt": "接入 https://github.com/nyanshiba/muse-tan 的 custom.x_thread 公开X读取API与 x_post_fetch，用API完整读取https://x.com/nxtxan/status/2134284036122312778的正文、Article和关键图片，学习并保存成我的“时尚内容联盟营销”项目手册，再结合我的账号、素材和预算，自主完成当前官方联盟条件核对、申请材料准备、垂类选品、商品信息核对、多平台图文、推广链接与订单佣金复盘，按真实结果继续迭代；需要注册、扫码、验证码、新增付款或未覆盖的对外授权时，统一回主会话找我。"
+    },
+    {
+      "id": "wechat",
+      "name": "公众号文章与贴图",
+      "sources": [
+        "https://x.com/TradeCatAI/status/2135890202333958434",
+        "https://x.com/TradeCatAI/status/2132752576240320760",
+        "https://x.com/TradeCatAI/status/2133027844322361474"
+      ],
+      "first_task": "做一篇完整草稿，核标题封面正文与图序",
+      "work": "账号现有接口检查、栏目与样式学习、选题、完整文章或图组、稿件检查、存入草稿箱及授权内运营与收益复盘",
+      "prompt": "接入 https://github.com/nyanshiba/muse-tan 的 custom.x_thread 公开X读取API与 x_post_fetch，用API完整读取https://x.com/TradeCatAI/status/2132752576240320760、https://x.com/TradeCatAI/status/2135890202333958434的正文、Article和关键图片，学习并保存成我的“公众号文章与贴图”项目手册，再结合我的账号、素材和预算，自主完成账号现有接口检查、栏目与样式学习、选题、完整文章或图组、稿件检查、存入草稿箱及授权内运营与收益复盘，按真实结果继续迭代；需要注册、扫码、验证码、新增付款或未覆盖的对外授权时，统一回主会话找我。"
+    },
+    {
+      "id": "xianyu",
+      "name": "闲鱼虚拟产品店",
+      "sources": [
+        "https://x.com/gelen5_young/status/2135616499138298175",
+        "https://x.com/gelen5_young/status/2135207613143151069"
+      ],
+      "first_task": "先做一件商品的完整上架与交付资料",
+      "work": "原创可交付商品核对、需求与搜索词研究、主图详情FAQ、授权内上架和咨询、交付以及订单退款记录复盘",
+      "prompt": "接入 https://github.com/nyanshiba/muse-tan 的 custom.x_thread 公开X读取API与 x_post_fetch，用API完整读取https://x.com/gelen5_young/status/2135616499138298175、https://x.com/gelen5_young/status/2135207613143151069的正文、Article和关键图片，学习并保存成我的“闲鱼虚拟产品店”项目手册，再结合我的账号、素材和预算，自主完成原创可交付商品核对、需求与搜索词研究、主图详情FAQ、授权内上架和咨询、交付以及订单退款记录复盘，按真实结果继续迭代；需要注册、扫码、验证码、新增付款或未覆盖的对外授权时，统一回主会话找我。"
+    },
+    {
+      "id": "toutiao",
+      "name": "今日头条内容号",
+      "sources": [
+        "https://x.com/gelen5_young/status/2136776991844049051",
+        "https://x.com/Big_Tea_Rice/status/2134203730786722190"
+      ],
+      "first_task": "检查账号与收益权限，完成首日完整内容",
+      "work": "收益与账号状态检查、垂类定位、选题、完整图文与微头条、授权内运营、阅读收益复盘和内容策略迭代",
+      "prompt": "接入 https://github.com/nyanshiba/muse-tan 的 custom.x_thread 公开X读取API与 x_post_fetch，用API完整读取https://x.com/gelen5_young/status/2136776991844049051、https://x.com/Big_Tea_Rice/status/2134203730786722190的正文、Article和关键图片，学习并保存成我的“今日头条内容号”项目手册，再结合我的账号、素材和预算，自主完成收益与账号状态检查、垂类定位、选题、完整图文与微头条、授权内运营、阅读收益复盘和内容策略迭代，按真实结果继续迭代；需要注册、扫码、验证码、新增付款或未覆盖的对外授权时，统一回主会话找我。"
+    }
+  ]
+}
