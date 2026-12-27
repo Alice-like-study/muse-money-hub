@@ -17,5 +17,5 @@
 
 ## 相关说明
 
-- [公开X读取API与Skill](../skills/muse-money-hub/references/api-read.md)
-- [主控Skill与会话协作](../skills/muse-money-hub/SKILL.md)
+- [公开X读取API与Skill](https://github.com/Alice-like-study/muse-money-hub/blob/main/skills/muse-money-hub/references/api-read.md)
+- [主控Skill与会话协作](https://github.com/Alice-like-study/muse-money-hub/blob/main/skills/muse-money-hub/SKILL.md)
