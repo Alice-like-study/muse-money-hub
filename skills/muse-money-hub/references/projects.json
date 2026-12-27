@@ -1,8 +1,11 @@
 {
   "default_projects": [
-    "toutiao",
+    "beauty-video",
+    "merchant-drama",
+    "affiliate-fashion",
+    "wechat",
     "xianyu",
-    "beauty-video"
+    "toutiao"
   ],
   "projects": [
     {

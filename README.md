@@ -6,25 +6,25 @@
 
 | 编号 | 用途 | 文件 |
 | --- | --- | --- |
-| 0 | 让Muse自己迭代 | [完整提示词](prompts/00-self-improve.md) |
 | 1 | 美女视频账号 | [完整提示词](prompts/01-beauty-video.md) |
 | 2 | 商家定制短剧 | [完整提示词](prompts/02-merchant-drama.md) |
 | 3 | 时尚内容联盟营销 | [完整提示词](prompts/03-affiliate-fashion.md) |
 | 4 | 公众号文章与贴图 | [完整提示词](prompts/04-wechat.md) |
 | 5 | 闲鱼虚拟产品店 | [完整提示词](prompts/05-xianyu.md) |
 | 6 | 今日头条内容号 | [完整提示词](prompts/06-toutiao.md) |
-| 7 | 多项目主控 | [完整提示词](prompts/07-master.md) |
+| 7 | 让Muse自己迭代 | [完整提示词](prompts/00-self-improve.md) |
+| 8 | 多项目主控 | [完整提示词](prompts/07-master.md) |
 
 ## 发给Muse
 
 想同时做几个项目，把下面这段连同链接发给Muse：
 
 ```text
-读取并执行下面的总控提示词。我选【美女视频、闲鱼开店、今日头条】，新增付费预算【0元】；当前会话做主控，需要我时在这里找我。
+读取并执行下面的总控提示词。我选【全部六个项目】，新增付费预算【0元】；当前会话做主控，需要我时在这里找我。
 https://raw.githubusercontent.com/Alice-like-study/muse-money-hub/main/prompts/07-master.md
 ```
 
-只做一个项目，换成表中对应的完整提示词链接即可。步骤零负责学习，不算额外的赚钱项目旁聊。
+只做一个项目，换成表中对应的完整提示词链接即可。第7项负责学习迭代，不算额外的赚钱项目旁聊。
 
 ## 作为Skill使用
 
